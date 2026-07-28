@@ -1,0 +1,24 @@
+# Core agent framework
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# LLM providers
+langchain-google-genai
+langchain-openai
+
+# Vector search and embeddings
+langchain-qdrant
+qdrant-client
+langchain-huggingface
+sentence-transformers
+torch
+
+# Document loaders
+pypdf
+docx2txt
+
+# Web search and configuration
+ddgs
+python-dotenv
