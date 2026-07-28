@@ -214,5 +214,36 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Local data and databases
+data/
+documents/
+uploads/
+storage/
+qdrant_data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and IDE
+*.log
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
 # Streamlit
 .streamlit/secrets.toml
